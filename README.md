@@ -171,6 +171,10 @@ Each stage produces an output file. You can edit that file before moving on. The
 | [course-deck-production](workspaces/course-deck-production/) | Unstructured material (PDFs, papers, notes) into polished PowerPoint slide decks | 5 |
 | [workspace-builder](workspaces/workspace-builder/) | Build a new ICM workspace for any domain | 5 |
 
+## Start a Software Repo
+
+[repo-templates/software-project](repo-templates/software-project/) applies ICM to a whole software project: a GitHub template with stages for brief, design, ticket, build, review, and release. See [repo-templates/README.md](repo-templates/README.md).
+
 ## Build Your Own Workspace
 
 The workspace-builder is a workspace whose output is a new workspace. It follows ICM conventions to produce workspaces that follow ICM conventions.
