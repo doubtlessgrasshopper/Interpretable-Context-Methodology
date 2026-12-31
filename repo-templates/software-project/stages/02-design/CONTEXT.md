@@ -21,7 +21,7 @@ Turn an approved brief into a design that can be cut into tickets.
 1. Find the real choices. For each, give two or three options and recommend one.
 2. Write the design from the template, including the ticket list.
 3. Write an ADR from `../../docs/adr/TEMPLATE.md` for each choice that meets the test in `../../docs/adr/CONTEXT.md`, and add its line to the index.
-4. If this is the first design, settle everything still marked `undecided`: the stack in `architecture.md`, the shared values path in `conventions.md`, and the Commands table in `../../AGENTS.md`.
+4. If nothing is built yet, settle what is still `undecided` in the reference docs and in the Commands table of `../../AGENTS.md`. Make the first ticket a skeleton: the empty project with every one of those commands working and one passing test.
 5. After the checkpoint, set the design to `approved` and its ADRs to `accepted`, then commit.
 
 ## Checkpoints

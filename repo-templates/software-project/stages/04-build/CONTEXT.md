@@ -29,7 +29,7 @@ Build one ticket and report what happened.
 
 | Check | Pass Condition |
 |-------|---------------|
-| In scope | `git status` shows only files the ticket lists, plus the report |
+| In scope | `git status` shows only files the ticket lists, plus this ticket's own files |
 | Criteria answered | The report has one line for each acceptance criterion |
 | Output is real | Test and lint output is pasted from a run made after the last edit |
 

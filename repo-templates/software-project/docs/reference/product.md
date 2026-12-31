@@ -2,10 +2,6 @@
 
 What this is, who it is for, and where it stops. New ideas are checked against this file.
 
-## Summary
-
-{{PROJECT_SUMMARY}}
-
 ## Who It Is For
 
 {{TARGET_USER}}

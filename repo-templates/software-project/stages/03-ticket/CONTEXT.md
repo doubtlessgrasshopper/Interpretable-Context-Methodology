@@ -21,7 +21,7 @@ Cut a design, bug, or small change into tickets that Gemini can build without gu
 2. Write one ticket per unit. Copy in the facts the builder needs, since Gemini reads the ticket and not the design.
 3. For a bug, state the cause and the steps to reproduce it, and make the first criterion a test that fails today.
 4. Set `Depends on` wherever two tickets touch the same file or one needs the other's result.
-5. After the checkpoint, commit and push the tickets. Say which to delegate first and which can run at the same time, each in its own git worktree so their changes stay apart.
+5. After the checkpoint, commit and push the tickets. Say which to delegate first and which can run at the same time, each in its own git worktree so their changes stay apart. Give the prompt to paste: `Follow stages/04-build/CONTEXT.md for ticket NNN.`
 
 ## Checkpoints
 

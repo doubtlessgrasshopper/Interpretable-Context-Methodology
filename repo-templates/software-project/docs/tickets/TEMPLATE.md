@@ -21,6 +21,12 @@
 
 [Exact names, types, and error results to create or keep. Copy them here from the design.]
 
+## Screens
+
+<!-- Delete if no screen changes. -->
+
+[Layout, every state, exact text, and what each control does. Copy them here from the design.]
+
 ## Acceptance Criteria
 
 - [ ] [A command to run and its result, or a behavior to see]

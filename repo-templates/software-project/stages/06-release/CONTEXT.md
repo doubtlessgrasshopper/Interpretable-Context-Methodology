@@ -1,6 +1,6 @@
 # 06 Release
 
-Ship approved work to: {{RELEASE_TARGET}}.
+Ship approved work to the place named in `references/runbook.md`.
 
 **Role:** Claude prepares. The human ships.
 
@@ -8,14 +8,14 @@ Ship approved work to: {{RELEASE_TARGET}}.
 
 | Source | File/Location | Section/Scope | Why |
 |--------|--------------|---------------|-----|
-| Stage 05 | `git log` since the last release tag | All commits | What is in this release |
+| Stage 05 | `git log` since the last release tag | All commits, or the whole log for a first release | What is in this release |
 | Tickets | `../../docs/tickets/` | The "Goal" of each ticket in those commits | What changed for users |
 | Reference | `references/runbook.md` | Full file | Exact release and rollback steps |
 | Commands | `../../AGENTS.md` | "Commands" | How to test |
 
 ## Process
 
-1. Confirm that every ticket in the log is done and that nothing is uncommitted.
+1. Confirm that every ticket in the log is done and that nothing is uncommitted. If the runbook still says `undecided`, write its steps with the human first.
 2. Run the test and lint commands on the commit to be released.
 3. Write the `CHANGELOG.md` entry in words a user would understand.
 4. After the checkpoint, follow the runbook. The human runs any step that publishes, spends money, or needs a login.

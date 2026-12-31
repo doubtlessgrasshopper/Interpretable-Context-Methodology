@@ -13,6 +13,10 @@ Check a build against its ticket. Then accept it, send it back, or fix the ticke
 | Code | `git status` and `git diff` | All uncommitted changes, or the pushed branch | What really happened |
 | Reference | `references/review-checklist.md` | Full file | What to look for |
 | Reference | `../../docs/reference/conventions.md` | Full file | Rules the code must follow |
+| Reference | `../../docs/reference/architecture.md` | Full file | Boundaries to respect, and facts to correct |
+| Reference | `../../docs/reference/glossary.md` | Full file | Names to match |
+| Reference | `../../docs/reference/design-system.md` | Full file, if screens changed | Look and required screen states |
+| Decisions | `../../docs/adr/CONTEXT.md` | Index, then the ADRs in this area | Choices the code must respect |
 | Template | `../../docs/tickets/TEMPLATE.review.md` | Full file | Shape of the output |
 
 ## Process
@@ -24,7 +28,8 @@ Check a build against its ticket. Then accept it, send it back, or fix the ticke
 5. Read the whole diff against the checklist.
 6. Write the review round, with one verdict.
 7. On `approved`, correct every reference doc this change made wrong.
-8. After the checkpoint, commit the code, ticket files, and doc fixes together. Start the message with the ticket number.
+8. After the checkpoint, if the human decided differently, change the verdict to match and note why.
+9. Commit only on `approved`: the code, ticket files, and doc fixes together, with the ticket number first in the message. On any other verdict, leave the code uncommitted and send the ticket back to stage 04.
 
 ## Checkpoints
 

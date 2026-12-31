@@ -20,7 +20,7 @@ From then on, that repo is the template's home. Replace `software-project/` here
 
 1. On the template repo, choose **Use this template**, then **Create a new repository**.
 2. Open the new repo in Claude Code and type `setup`.
-3. Answer the seven questions in one reply. Anything you skip gets a default.
+3. Answer the seven questions in one reply. Only question 2, what the project does, needs an answer. The rest have defaults.
 4. Describe the first feature. It starts at stage 01.
 
 GitHub copies the template once. Later improvements to the template do not reach projects already made from it.
@@ -43,7 +43,7 @@ Contracts, checkpoints, audits, layers, one home per fact, and line limits are u
 
 The template only adds files beside the code, so a mature project can take it on in steps and stop at any of them.
 
-1. **Overlay.** Add `AGENTS.md`, `CLAUDE.md`, `CONTEXT.md`, `stages/`, and any missing templates. Leave existing docs where they are and point the Inputs tables at them. No code moves.
+1. **Overlay.** Add `AGENTS.md`, `CLAUDE.md`, `CONTEXT.md`, `stages/`, and any missing templates, merging with any that exist. If the project already uses `CONTEXT.md` as a glossary, move that to `docs/reference/glossary.md` first. Leave other docs where they are and point the Inputs tables at them. No code moves.
 2. **Fill in as you go.** Write `product.md`, `architecture.md`, and `conventions.md` when the next feature needs them. Old specs and tickets stay as history.
 3. **Tidy, only if it hurts.** Merge documents when two of them disagree.
 

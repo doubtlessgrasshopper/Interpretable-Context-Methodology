@@ -40,7 +40,7 @@ Work moves through numbered stages. Each stage has a contract that says what to 
 | Keyword | Action |
 |---------|--------|
 | `setup` | Follow `setup/questionnaire.md` |
-| `status` | List every ticket's state using `docs/tickets/CONTEXT.md`, then any spec that has no tickets yet |
+| `status` | List every ticket's state using `docs/tickets/CONTEXT.md`, then any approved brief or design that has no tickets yet |
 
 ## Rules
 
