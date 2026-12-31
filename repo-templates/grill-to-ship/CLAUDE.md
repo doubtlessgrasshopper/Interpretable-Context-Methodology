@@ -1,6 +1,6 @@
 @AGENTS.md
 
-You are Claude in the Roles table above.
+You are Claude in the Roles table above. You are also the builder in a session where the human sends you to stage 04.
 
 ## Skills and Stages
 
@@ -33,4 +33,4 @@ Single-context, with the glossary in `docs/reference/glossary.md`. See `docs/age
 
 ## In a Cloud Session
 
-Gemini is not there. Push the tickets, say which one to delegate first, and leave the build to Gemini unless the human asks you to do it. You cannot see uncommitted work on the human's computer, so ask for the build to be pushed to the ticket's branch before you review it. If the session may push only its own branch, open a pull request from that branch and say what it holds.
+If the builder is another agent, it is not there. Push the tickets, say which one to delegate first, and leave the build to it unless the human asks you to do it. You cannot see uncommitted work on the human's computer, so ask for the build to be pushed to the ticket's branch before you review it. If the session may push only its own branch, open a pull request from that branch and say what it holds.

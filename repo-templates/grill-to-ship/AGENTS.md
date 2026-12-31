@@ -21,11 +21,11 @@ Work moves through numbered stages. Each stage has a contract that says what to 
 | Who | Role | Stages |
 |-----|------|--------|
 | Claude | Architect, UI designer, reviewer | 01, 02, 03, 05, 06 |
-| Gemini (Antigravity CLI, `agy`) | Implementer | 04 |
+| Builder: {{BUILDER}} | Implementer | 04 |
 | Human | Decides at every checkpoint | All |
 
 - **Claude** writes specs, ADRs, tickets, and reviews. It writes feature code or tests only when the human asks. Tiny changes, prototypes, and docs are fine.
-- **Gemini** builds one ticket at a time, changes only the files in its scope, leaves the work uncommitted on the ticket's branch, and writes the report beside the ticket.
+- **The builder** builds one ticket at a time, changes only the files in its scope, leaves the work uncommitted on the ticket's branch, and writes the report beside the ticket.
 
 ## Branches
 

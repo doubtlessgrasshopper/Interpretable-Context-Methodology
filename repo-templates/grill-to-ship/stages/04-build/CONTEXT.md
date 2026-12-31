@@ -2,7 +2,7 @@
 
 Build one ticket and report what happened.
 
-**Role:** Gemini, in a fresh session for each ticket.
+**Role:** the builder named in `../../AGENTS.md`, in a fresh session for each ticket.
 
 ## Inputs
 

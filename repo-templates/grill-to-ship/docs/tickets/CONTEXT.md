@@ -7,7 +7,7 @@ How this folder works. Each ticket is up to three files that sort together. Toge
 | File | Written by | Holds |
 |------|-----------|-------|
 | `NNN-[slug].md` | Claude | The job |
-| `NNN-[slug].report.md` | Gemini | What was built, one round per build |
+| `NNN-[slug].report.md` | The builder | What was built, one round per build |
 | `NNN-[slug].review.md` | Claude | The verdict, one round per review |
 
 ## Where to Look

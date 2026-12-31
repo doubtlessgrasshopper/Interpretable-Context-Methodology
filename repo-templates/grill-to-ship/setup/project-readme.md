@@ -2,22 +2,20 @@
 
 {{PROJECT_SUMMARY}}
 
-## Set Up This Repo
-
-This repo was just created from a template. It needs the [mattpocock skills](https://github.com/mattpocock/skills), which you add in Claude Code with `/plugin install mattpocock-skills`. Then type `setup` and answer three questions. Setup deletes this section when it finishes.
-
 ## Install and Run
 
 The commands are in the Commands table in [AGENTS.md](AGENTS.md).
 
 ## How Work Happens Here
 
+The skills below are the [mattpocock skills](https://github.com/mattpocock/skills). Add them in Claude Code with `/plugin install mattpocock-skills`.
+
 | Stage | You | Then |
 |-------|-----|------|
 | 01 Grill | Type `/mattpocock-skills:grill-with-docs` and your idea | Answer until nothing is open. Claude writes the answers into `docs/`. |
 | 02 Spec | In the same session, type `/mattpocock-skills:to-spec` | Approve the spec |
 | 03 Ticket | In the same session, type `/mattpocock-skills:to-tickets` | Approve the list. Claude gives you a prompt for each ready ticket. |
-| 04 Build | Paste that prompt into Gemini, one fresh session per ticket | It leaves a report beside the ticket |
+| 04 Build | Paste that prompt into the builder, one fresh session per ticket. [AGENTS.md](AGENTS.md) says which agent that is. | It leaves a report beside the ticket |
 | 05 Review | In a fresh Claude Code session, ask for a review of the ticket | Merge the pull request, or see it go back to stage 04. After a merge, type `status` to see which tickets it freed. |
 | 06 Release | Ask Claude to follow `stages/06-release/CONTEXT.md` | Decide, and run the steps that publish |
 

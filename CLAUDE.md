@@ -14,7 +14,7 @@ model-workspace-protocol/
 │   ├── placeholder-syntax.md          (how {{VARIABLES}} work)
 │   └── templates/                     (blank starting points for new workspaces)
 ├── repo-templates/                    (starting points for whole repos)
-│   └── software-project/              (GitHub template for new software projects)
+│   └── grill-to-ship/                 (GitHub template for new software projects)
 └── workspaces/
     ├── script-to-animation/           (content idea -> animated video)
     ├── course-deck-production/        (unstructured material -> course PowerPoints)
