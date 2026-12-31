@@ -2,13 +2,14 @@
 
 Check a build against its ticket. Then accept it, send it back, or fix the ticket.
 
-**Role:** Claude.
+**Role:** Claude, in a fresh session for each ticket.
 
 ## Inputs
 
 | Source | File/Location | Section/Scope | Why |
 |--------|--------------|---------------|-----|
 | Stage 03 | `../../docs/tickets/NNN-[slug].md` | Full file | What was asked for |
+| Stage 02 | The spec named in the ticket | The stories the ticket names | What it was for |
 | Stage 04 | `../../docs/tickets/NNN-[slug].report.md` | Newest round | What the builder says happened |
 | Code | `git diff origin/main...HEAD` | The whole diff, after step 1 | What really happened |
 | Reference | `references/review-checklist.md` | Full file | What to look for |
@@ -22,11 +23,11 @@ Check a build against its ticket. Then accept it, send it back, or fix the ticke
 ## Process
 
 1. On the ticket's branch, commit the build if it is not committed yet, then merge in the latest `main`. The review covers what would really be merged.
-2. If the report says `blocked`, answer the question by editing the ticket, write a review round with the verdict `ticket updated`, and go to step 9.
+2. If the report says `question`, answer it by editing the ticket, write a review round with the verdict `ticket updated`, and go to step 9.
 3. Compare the changed files with the ticket's scope.
 4. Run the test and lint commands yourself. The report's output does not count as proof.
 5. Check each acceptance criterion and note the evidence for it.
-6. Read the whole diff against the checklist.
+6. Read the whole diff against the checklist. For a large or risky change, also run the `mattpocock-skills:code-review` skill against `origin/main`, with the ticket as its spec and `conventions.md` as its standards.
 7. Write the review round, with one verdict.
 8. On `approved`, correct every reference doc this change made wrong.
 9. Commit to the ticket's branch and push. On `approved`, open the pull request, or update the one already open. On any other verdict, send the ticket back to stage 04.

@@ -173,7 +173,7 @@ Each stage produces an output file. You can edit that file before moving on. The
 
 ## Start a Software Repo
 
-[repo-templates/software-project](repo-templates/software-project/) applies ICM to a whole software project: a GitHub template with stages for brief, design, ticket, build, review, and release. See [repo-templates/README.md](repo-templates/README.md).
+[repo-templates/software-project](repo-templates/software-project/) applies ICM to a whole software project: a GitHub template with stages to grill, spec, ticket, build, review, and release, driven by the [mattpocock skills](https://github.com/mattpocock/skills). See [repo-templates/README.md](repo-templates/README.md).
 
 ## Build Your Own Workspace
 

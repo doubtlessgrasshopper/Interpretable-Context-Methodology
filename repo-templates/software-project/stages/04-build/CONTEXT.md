@@ -2,7 +2,7 @@
 
 Build one ticket and report what happened.
 
-**Role:** Gemini.
+**Role:** Gemini, in a fresh session for each ticket.
 
 ## Inputs
 
@@ -17,14 +17,14 @@ Build one ticket and report what happened.
 
 ## Process
 
-1. Check that every ticket under `Depends on` is merged into `main`.
+1. Check that the ticket says `Scope: checked` and that every ticket under `Blocked by` is merged into `main`.
 2. Switch to the branch `NNN-[slug]`. For a first build, make it from the latest `main`. For a rebuild, pull it. If the working tree holds another ticket's work, use a new git worktree.
-3. Write a test for each acceptance criterion that a test can check, and see it fail.
-4. Write the code that makes the tests pass, inside the files in scope.
+3. Take the acceptance criteria one at a time. Write one test through the interface the ticket marks, see it fail, and write just enough code to pass it. Then take the next.
+4. Stay inside the files in scope. Leave tidying for review.
 5. Run the test and lint commands on the whole project.
 6. Write the report with the real command output. Leave all changes uncommitted on the branch.
 
-**When you are blocked:** if a dependency is not done, the ticket is unclear, two parts conflict, or the work needs a file outside the scope, stop. Write the report with `Result: blocked` and the exact question. A blocked report is a good result, and a guess is not.
+**When you have a question:** if step 1 fails, the ticket is unclear, two parts conflict, or the work needs a file outside the scope, stop. Write the report with `Result: question` and the exact question. A good question is a good result, and a guess is not.
 
 ## Audit
 

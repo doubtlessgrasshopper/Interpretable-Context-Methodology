@@ -4,11 +4,11 @@ What every screen has in common. Exact values live in code, at the Shared Values
 
 ## Platforms
 
-{{UI_PLATFORMS}}
+undecided
 
 ## Look and Feel
 
-{{UI_LOOK}}
+undecided
 
 ## Screen States
 

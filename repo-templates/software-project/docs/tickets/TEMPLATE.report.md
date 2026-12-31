@@ -4,7 +4,7 @@
 
 ## Round 1
 
-**Result:** built | blocked
+**Result:** built | question
 
 ### What Changed
 
@@ -26,4 +26,4 @@
 
 ### Questions and Surprises
 
-[If blocked, the exact question. Otherwise anything the reviewer should know, or "None".]
+[If the result is `question`, the exact question. Otherwise anything the reviewer should know, or "None".]

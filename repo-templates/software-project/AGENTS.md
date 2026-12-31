@@ -12,7 +12,8 @@ Work moves through numbered stages. Each stage has a contract that says what to 
 | `stages/` | One contract per stage |
 | `docs/reference/` | Rules that stay true across tasks |
 | `docs/adr/` | Decisions and why they were made |
-| `docs/specs/` | Briefs and designs, one pair per feature |
+| `docs/agents/` | Where skills read and write in this repo |
+| `docs/specs/` | One spec per feature |
 | `docs/tickets/` | Tickets, build reports, and reviews |
 
 ## Roles
@@ -28,7 +29,7 @@ Work moves through numbered stages. Each stage has a contract that says what to 
 
 ## Branches
 
-- Briefs, designs, ADRs, tickets, and direct fixes are committed to `main`.
+- Reference docs, ADRs, specs, tickets, and direct fixes are committed to `main`.
 - Each ticket is built and reviewed on its own branch, `NNN-[slug]`, made from the latest `main`.
 - Each ticket gets one pull request, titled `NNN: [goal]`. Claude opens it when the review says `approved`. The human squash-merges it, so `main` gains one commit per ticket.
 
@@ -36,23 +37,23 @@ Work moves through numbered stages. Each stage has a contract that says what to 
 
 | To | Run |
 |----|-----|
-| Install | `{{INSTALL_COMMAND}}` |
-| Run | `{{RUN_COMMAND}}` |
-| Test | `{{TEST_COMMAND}}` |
-| Lint | `{{LINT_COMMAND}}` |
+| Install | undecided |
+| Run | undecided |
+| Test | undecided |
+| Lint | undecided |
 
 ## Triggers
 
 | Keyword | Action |
 |---------|--------|
 | `setup` | Follow `setup/questionnaire.md` |
-| `status` | List every ticket's state using `docs/tickets/CONTEXT.md`, then any approved brief or design that has no tickets yet |
+| `status` | List every ticket's state using `docs/tickets/CONTEXT.md`, then any approved spec that has no tickets yet |
 
 ## Rules
 
 - Load what your stage's Inputs table lists. Go wider only when the task forces it, and say so.
 - Every fact has one home. Before you create a document, find its home in `docs/document-guide.md`.
-- `CONTEXT.md` files hold routing only. Domain terms go in `docs/reference/glossary.md`, even when a skill says to put them in `CONTEXT.md`.
+- `CONTEXT.md` files hold routing only. Domain terms go in `docs/reference/glossary.md`.
 - Learn patterns from `docs/reference/` and the current code. Old specs and tickets are history.
 
 ## Definition of Done

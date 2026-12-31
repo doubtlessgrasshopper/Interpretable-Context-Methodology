@@ -4,12 +4,14 @@ Find the row that matches what you have. Open that contract and nothing else yet
 
 | You have | Go to |
 |----------|-------|
-| A new idea or feature | `stages/01-brief/CONTEXT.md` |
-| An approved brief | `stages/02-design/CONTEXT.md` |
-| An approved design | `stages/03-ticket/CONTEXT.md` |
-| A small change that needs no design decision and fits in one ticket | `stages/03-ticket/CONTEXT.md` |
-| A bug | Find the cause first, then `stages/03-ticket/CONTEXT.md` |
-| A ticket to build, or a review sending one back | `stages/04-build/CONTEXT.md` |
+| A new project, idea, or feature | `stages/01-grill/CONTEXT.md` |
+| An idea too big to talk through in one session | `docs/agents/issue-tracker.md`, "Wayfinding Operations" |
+| A finished grilling or map | `stages/02-spec/CONTEXT.md` |
+| An approved spec | `stages/03-ticket/CONTEXT.md` |
+| A `pending` ticket whose blockers have merged | `stages/03-ticket/CONTEXT.md` |
+| A small change that needs no decision and fits in one ticket | `stages/03-ticket/CONTEXT.md` |
+| A bug | Find the cause first, with the first four phases of the `diagnosing-bugs` skill. Then `stages/03-ticket/CONTEXT.md` |
+| A ready ticket, or a review sending one back | `stages/04-build/CONTEXT.md` |
 | A build report with no review of that round | `stages/05-review/CONTEXT.md` |
 | Approved work to ship | `stages/06-release/CONTEXT.md` |
 | A typo, docs, or config fix | Make the change directly on `main` |

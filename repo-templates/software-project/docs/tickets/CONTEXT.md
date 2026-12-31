@@ -24,10 +24,11 @@ Compare the newest report round with the newest review round. If the report's nu
 | Newest is | It says | State | Next |
 |-----------|---------|-------|------|
 | Anything | The ticket has a `Dropped` line | Dropped | Nothing |
-| The ticket, with no report | A `Depends on` ticket is not merged | Waiting | That ticket |
-| The ticket, with no report | No open dependency | Ready | Stage 04 |
+| The ticket, with no report | A `Blocked by` ticket is not merged | Waiting | That ticket |
+| The ticket, with no report | Blockers merged, `Scope: pending` | Needs scope | Stage 03 |
+| The ticket, with no report | Blockers merged, `Scope: checked` | Ready | Stage 04 |
 | Report | `built` | Awaiting review | Stage 05 |
-| Report | `blocked` | Blocked | Stage 05 answers it |
+| Report | `question` | Has a question | Stage 05 answers it |
 | Review | `changes requested` or `ticket updated` | Back to build | Stage 04 |
 | Review, on the branch | `approved` | Approved | The human merges the pull request |
 | Review, on `main` | `approved` | Done | Stage 06, or nothing |

@@ -1,11 +1,12 @@
 # NNN: [Goal as a short command]
 
-**Design:** `../specs/[slug]-design.md`, or none
-**Depends on:** [Ticket numbers, or none]
+**Spec:** `../specs/[slug]-spec.md`, stories [numbers], or none
+**Blocked by:** [Ticket numbers, or none]
+**Scope:** checked | pending
 
 ## Goal
 
-[One sentence: what is true when this is done.]
+[One sentence: what someone can see working when this is done.]
 
 ## Context
 
@@ -19,13 +20,13 @@
 
 ## Interfaces
 
-[Exact names, types, and error results to create or keep. Copy them here from the design.]
+[Exact names, types, and error results to create or keep. Mark the ones the tests go through.]
 
 ## Screens
 
 <!-- Delete if no screen changes. -->
 
-[Layout, every state, exact text, and what each control does. Copy them here from the design.]
+[Layout, every state, exact text, and what each control does. Copy them here from the spec.]
 
 ## Acceptance Criteria
 

@@ -4,7 +4,7 @@ How the system is put together today. Write what the code does not show by itsel
 
 ## Stack
 
-{{STACK}}
+undecided
 
 ## Components
 
@@ -24,6 +24,6 @@ Nothing built yet. Describe the main path from input to stored or shown result, 
 
 ## Limits
 
-Hard limits every design must respect, such as supported versions, offline use, speed, cost, or privacy.
+Hard limits every spec must respect, such as supported versions, offline use, speed, cost, or privacy.
 
-{{LIMITS}}
+undecided

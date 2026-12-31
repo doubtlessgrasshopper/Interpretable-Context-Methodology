@@ -9,9 +9,9 @@ An agent reads from the top and stops when it has enough.
 | Layer | Question it answers | Files here | Changes | Keep it |
 |-------|--------------------|------------|---------|---------|
 | 0 | Where am I, and what always applies? | `AGENTS.md`, `CLAUDE.md` | Rarely | Under 80 lines, since every session pays for it |
-| 1 | Where do I go? | `CONTEXT.md` | When a stage is added | Under 40 lines |
+| 1 | Where do I go? | `CONTEXT.md`, and `CONTEXT-MAP.md` for skills | When a stage is added | Under 40 lines |
 | 2 | What do I do? | `stages/*/CONTEXT.md` | When the process fails you | Under 80 lines each |
-| 3 | What rules apply? | `docs/reference/`, `docs/adr/`, `stages/*/references/` | When the project's truth changes | Under 200 lines each |
+| 3 | What rules apply? | `docs/reference/`, `docs/adr/`, `docs/agents/`, `stages/*/references/` | When the project's truth changes | Under 200 lines each |
 | 4 | What am I working on? | `docs/specs/`, `docs/tickets/` | Every task | One feature or ticket each |
 
 Layer 3 is the factory and Layer 4 is the product. If a file is a rule to follow, it is Layer 3. If it is material to work on, it is Layer 4. A file that is both should be split.
@@ -28,12 +28,12 @@ Layer 3 is the factory and Layer 4 is the product. If a file is a rule to follow
 | How screens look and behave | `docs/reference/design-system.md` |
 | A command to run | The Commands table in `AGENTS.md` |
 | A setting's name and purpose | `.env.example` |
-| What to build next, and why | A brief in `docs/specs/` |
-| How a feature will work | A design in `docs/specs/` |
+| What a feature does, why, and how it will work | A spec in `docs/specs/` |
 | One piece of work | A ticket in `docs/tickets/` |
 | A mistake review should catch | `stages/05-review/references/review-checklist.md` |
 | How to ship or undo a release | `stages/06-release/references/runbook.md` |
-| An idea for someday | A GitHub issue, until someone writes its brief |
+| Where a skill should read or write | `docs/agents/` |
+| An idea for someday | A GitHub issue, until someone grills it |
 
 ## Add These Only When They Hurt to Be Without
 
@@ -46,6 +46,7 @@ Layer 3 is the factory and Layer 4 is the product. If a file is a rule to follow
 | `docs/reference/[service].md` | 3 | An outside API behaves in ways its own docs do not say |
 | `docs/reference/security.md` | 3 | The project holds accounts, payments, or personal data |
 | `skills/[name]/SKILL.md` | 3 | Several stages need the same specialist knowledge |
+| `docs/wayfinding/[effort]/` | 4 | An idea is too big to grill in one session, so `wayfinder` maps it |
 | `docs/research/[slug].md` | 4 | Finding the answer took real work and someone will ask again |
 
 ## Leave These Out

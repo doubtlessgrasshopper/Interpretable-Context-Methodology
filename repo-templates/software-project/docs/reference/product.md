@@ -4,18 +4,18 @@ What this is, who it is for, and where it stops. New ideas are checked against t
 
 ## Who It Is For
 
-{{TARGET_USER}}
+undecided
 
 ## The Problem It Solves
 
-{{PROBLEM}}
+undecided
 
 ## Goals
 
-{{GOALS}}
+undecided
 
 ## Non-Goals
 
 Things this project will not do, even if asked. Changing this list is the human's decision.
 
-{{NON_GOALS}}
+undecided
