@@ -27,6 +27,10 @@ Settle the open decisions by interview, and write each answer into its home as i
 5. If the idea turns out too big for one session, stop and suggest `/mattpocock-skills:wayfinder`.
 6. After the checkpoint, commit to `main`. Stay in this session for stage 02.
 
+## When You Come Back
+
+When something learned later makes a decision wrong, reopen that decision and whatever depends on it, and leave the rest settled. Start from the evidence: the review that said `rethink`, or what the human saw. For a small question, call the `grilling` and `domain-modeling` skills yourself. Replace an ADR with a new one. Then go to "When You Come Back" in stage 02.
+
 ## Checkpoints
 
 | After Step | Agent Presents | Human Decides |

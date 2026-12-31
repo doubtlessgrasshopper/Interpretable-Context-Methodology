@@ -47,14 +47,16 @@ Work moves through numbered stages. Each stage has a contract that says what to 
 | Keyword | Action |
 |---------|--------|
 | `setup` | Follow `setup/questionnaire.md` |
-| `status` | List every ticket's state using `docs/tickets/CONTEXT.md`, then any approved spec that has no tickets yet |
+| `status` | List every ticket's state using `docs/tickets/CONTEXT.md`, then any `approved` spec that has no tickets yet, or whose tickets are all Done or Dropped and so needs a `retro` |
+| `retro` | Follow `stages/retro/CONTEXT.md` |
 
 ## Rules
 
 - Load what your stage's Inputs table lists. Go wider only when the task forces it, and say so.
 - Every fact has one home. Before you create a document, find its home in `docs/document-guide.md`.
 - `CONTEXT.md` files hold routing only. Domain terms go in `docs/reference/glossary.md`.
-- Learn patterns from `docs/reference/` and the current code. Old specs and tickets are history.
+- Learn patterns from `docs/reference/` and the current code. Finished specs and merged tickets are history.
+- Going back is normal. When something you learn makes an earlier decision wrong, say so and use the way back in `CONTEXT.md`. Do not build around it.
 
 ## Definition of Done
 

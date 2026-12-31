@@ -25,6 +25,12 @@ Write up what the grilling settled as one spec that can be cut into tickets.
 4. Compare it with the conversation. Add any decision it misses, and take out anything nobody decided.
 5. After the checkpoint, set its status to `approved` and commit to `main`. Stay in this session for stage 03.
 
+## When You Come Back
+
+A spec is live until its status is `finished`. To change a live one, edit it directly and skip the skill. Keep the story numbers: add new stories at the end, and mark a removed one `Removed`. Add a line to "Changes" with the date, what changed, and what taught you that. Get the change approved, commit it, then go to "When You Come Back" in stage 03.
+
+A `finished` spec is history. Write a new spec instead.
+
 ## Checkpoints
 
 | After Step | Agent Presents | Human Decides |

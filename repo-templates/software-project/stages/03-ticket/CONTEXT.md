@@ -26,6 +26,21 @@ Cut a spec, bug, or small change into tickets that Gemini can build without gues
 
 **When a pending ticket's blockers have all merged:** do steps 4 and 5 for it, from the new `main`.
 
+## When You Come Back
+
+After a live spec changes, compare every one of its tickets with the changed stories:
+
+| The ticket is | Do this |
+|---------------|---------|
+| Not affected | Leave it |
+| Affected, with no branch yet | Edit it, then do step 4 for it |
+| Affected, with a branch | Drop it, close its pull request, and write a new ticket that says what to reuse from the old branch |
+| Affected, and merged | Write a new ticket that changes the result |
+| No longer needed | Drop it |
+| Missing, for a new story | Write one |
+
+Point any `Blocked by` that names a dropped ticket at its replacement, or remove it. Then do step 5.
+
 ## Checkpoints
 
 | After Step | Agent Presents | Human Decides |

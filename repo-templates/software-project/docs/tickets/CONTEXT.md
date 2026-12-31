@@ -30,6 +30,7 @@ Compare the newest report round with the newest review round. If the report's nu
 | Report | `built` | Awaiting review | Stage 05 |
 | Report | `question` | Has a question | Stage 05 answers it |
 | Review | `changes requested` or `ticket updated` | Back to build | Stage 04 |
+| Review | `rethink` | Rethinking | Stage 01, "When You Come Back" |
 | Review, on the branch | `approved` | Approved | The human merges the pull request |
 | Review, on `main` | `approved` | Done | Stage 06, or nothing |
 

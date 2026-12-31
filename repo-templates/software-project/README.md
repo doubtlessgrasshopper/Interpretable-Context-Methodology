@@ -23,6 +23,8 @@ The commands are in the Commands table in [AGENTS.md](AGENTS.md).
 
 Every stage writes a plain file you can edit before the next one reads it. Bugs and small changes start at stage 03. [CONTEXT.md](CONTEXT.md) shows where everything else starts.
 
+**Changing your mind is part of the process.** When building or using something shows that an earlier decision was wrong, say so in Claude Code. You go back over that one decision, the spec gets updated, and the tickets not built yet follow it. When a feature's last ticket merges, type `retro`: a few minutes to check the result against the spec and turn what you learned into better rules.
+
 To see where things stand, type `status` in Claude Code. To find where a document belongs, see [docs/document-guide.md](docs/document-guide.md).
 
 The structure follows the [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) by Jake Van Clief. The skills are by Matt Pocock.

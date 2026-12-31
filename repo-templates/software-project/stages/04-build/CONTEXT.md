@@ -24,7 +24,7 @@ Build one ticket and report what happened.
 5. Run the test and lint commands on the whole project.
 6. Write the report with the real command output. Leave all changes uncommitted on the branch.
 
-**When you have a question:** if step 1 fails, the ticket is unclear, two parts conflict, or the work needs a file outside the scope, stop. Write the report with `Result: question` and the exact question. A good question is a good result, and a guess is not.
+**When you have a question:** if step 1 fails, the ticket is unclear or looks wrong, two parts conflict, or the work needs a file outside the scope, stop. Write the report with `Result: question` and the exact question. A good question is a good result, and a guess is not.
 
 ## Audit
 

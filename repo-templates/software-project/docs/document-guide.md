@@ -10,7 +10,7 @@ An agent reads from the top and stops when it has enough.
 |-------|--------------------|------------|---------|---------|
 | 0 | Where am I, and what always applies? | `AGENTS.md`, `CLAUDE.md` | Rarely | Under 80 lines, since every session pays for it |
 | 1 | Where do I go? | `CONTEXT.md`, and `CONTEXT-MAP.md` for skills | When a stage is added | Under 40 lines |
-| 2 | What do I do? | `stages/*/CONTEXT.md` | When the process fails you | Under 80 lines each |
+| 2 | What do I do? | `stages/*/CONTEXT.md` | When a retro finds the process at fault | Under 80 lines each |
 | 3 | What rules apply? | `docs/reference/`, `docs/adr/`, `docs/agents/`, `stages/*/references/` | When the project's truth changes | Under 200 lines each |
 | 4 | What am I working on? | `docs/specs/`, `docs/tickets/` | Every task | One feature or ticket each |
 
@@ -54,9 +54,10 @@ Layer 3 is the factory and Layer 4 is the product. If a file is a rule to follow
 | Document | Because |
 |----------|---------|
 | Status or progress notes | Ticket files already show state. Type `status`. |
+| Retro notes | Each lesson goes into the file it changes, and the commit says why |
 | A list of files and folders | The folders show it, and the copy goes stale |
 | A summary of another document | It becomes a second home for the same facts |
 
 ## Keeping It True
 
-Stage 05 corrects any reference doc a change made wrong, in the same pull request as the change. Specs, tickets, and accepted ADRs are records of their time, so nobody updates them afterward.
+Stage 05 corrects any reference doc a change made wrong, in the same pull request as the change. A spec stays live until its feature is finished, and each change is noted in it. Finished specs, merged tickets, and accepted ADRs are records of their time, so nobody updates them afterward. A `retro` turns what each feature taught into edits to these rules.

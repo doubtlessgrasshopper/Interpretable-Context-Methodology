@@ -1,6 +1,6 @@
 # Spec: [Feature]
 
-**Status:** draft | approved | replaced by [spec]
+**Status:** draft | approved | finished | replaced by [spec]
 **Decisions:** [ADR numbers, or none]
 
 ## Problem Statement
@@ -40,6 +40,12 @@
 ## Out of Scope
 
 - [Something a reader might expect that this does not include]
+
+## Changes
+
+<!-- One line for each change after approval. Delete if none. -->
+
+- YYYY-MM-DD: [What changed, and what taught you that, such as a ticket's review]
 
 ## Further Notes
 

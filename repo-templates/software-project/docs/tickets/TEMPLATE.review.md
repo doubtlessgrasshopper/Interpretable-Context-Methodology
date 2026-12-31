@@ -4,7 +4,7 @@
 
 ## Round 1
 
-**Verdict:** approved | changes requested | ticket updated
+**Verdict:** approved | changes requested | ticket updated | rethink
 
 ### Acceptance Criteria
 
@@ -17,6 +17,12 @@
 | Blocking | Where | Problem | Needed |
 |----------|-------|---------|--------|
 | yes / no | `path/to/file:line` | [What goes wrong, and when] | [What would fix it] |
+
+### Rethink
+
+<!-- Only for the verdict `rethink`. Delete otherwise. -->
+
+[The decision or story that is wrong, what showed it, and which other tickets it may touch.]
 
 ### Follow-Ups
 

@@ -1,6 +1,6 @@
 # 05 Review
 
-Check a build against its ticket. Then accept it, send it back, or fix the ticket.
+Check a build against its ticket. Then accept it, send it back, fix the ticket, or reopen the decision behind it.
 
 **Role:** Claude, in a fresh session for each ticket.
 
@@ -23,15 +23,16 @@ Check a build against its ticket. Then accept it, send it back, or fix the ticke
 ## Process
 
 1. On the ticket's branch, commit the build if it is not committed yet, then merge in the latest `main`. The review covers what would really be merged.
-2. If the report says `question`, answer it by editing the ticket, write a review round with the verdict `ticket updated`, and go to step 9.
+2. If the report says `question`, answer it by editing the ticket, write a review round with the verdict `ticket updated`, and go to step 9. If the answer would change the spec, the verdict is `rethink`.
 3. Compare the changed files with the ticket's scope.
 4. Run the test and lint commands yourself. The report's output does not count as proof.
 5. Check each acceptance criterion and note the evidence for it.
 6. Read the whole diff against the checklist. For a large or risky change, also run the `mattpocock-skills:code-review` skill against `origin/main`, with the ticket as its spec and `conventions.md` as its standards.
-7. Write the review round, with one verdict.
+7. Write the review round, with one verdict. Use `rethink` when the build did what the ticket says, but the spec or a decision behind it is wrong.
 8. On `approved`, correct every reference doc this change made wrong.
-9. Commit to the ticket's branch and push. On `approved`, open the pull request, or update the one already open. On any other verdict, send the ticket back to stage 04.
-10. If the human overrules the verdict, change it to match, note why, and redo step 9.
+9. Commit to the ticket's branch and push. On `approved`, open the pull request, or update the one already open. On `rethink`, close any open pull request and go to "When You Come Back" in stage 01. On the other two, send the ticket back to stage 04.
+10. If an approved build still taught you something that makes the rest of the spec wrong, say so and take that to stage 01 the same way.
+11. If the human overrules the verdict, change it to match, note why, and redo step 9.
 
 ## Checkpoints
 
@@ -45,7 +46,7 @@ Check a build against its ticket. Then accept it, send it back, or fix the ticke
 |-------|---------------|
 | Nothing skipped | Each criterion has a pass or fail with evidence |
 | Findings can be acted on | Each has a file, a line, what goes wrong, and what is needed |
-| Verdict matches | `approved` has no failed criterion and no blocking finding |
+| Verdict matches | `approved` has no failed criterion and no blocking finding, and `rethink` names the decision that is wrong |
 
 ## Outputs
 

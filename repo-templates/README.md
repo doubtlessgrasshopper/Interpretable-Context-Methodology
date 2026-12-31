@@ -47,6 +47,7 @@ The template follows [`_core/CONVENTIONS.md`](../_core/CONVENTIONS.md), with the
 | `status` checks for files in `output/` | `status` reads each ticket's newest round | Many tickets are open at once, at different stages |
 | `CLAUDE.md` holds Layer 0 | `AGENTS.md` holds it and `CLAUDE.md` imports it | Agents from two companies read the same rules |
 | No branching rules | One branch and one pull request per ticket | Tickets can be built at the same time, and a build can be reviewed from any machine |
+| You go back by editing an earlier output by hand | A `rethink` verdict, specs that stay live, and a `retro` after each feature | Building teaches things the plan missed, and the tickets still waiting need to hear about it |
 | `setup/` stays in the workspace | `setup` deletes itself at the end | A project is set up once |
 
 Contracts, checkpoints, audits, layers, one home per fact, and line limits are unchanged.

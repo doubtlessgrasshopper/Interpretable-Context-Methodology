@@ -13,6 +13,8 @@ Find the row that matches what you have. Open that contract and nothing else yet
 | A bug | Find the cause first, with the first four phases of the `diagnosing-bugs` skill. Then `stages/03-ticket/CONTEXT.md` |
 | A ready ticket, or a review sending one back | `stages/04-build/CONTEXT.md` |
 | A build report with no review of that round | `stages/05-review/CONTEXT.md` |
+| A discovery that makes a decision or an unfinished spec wrong | `stages/01-grill/CONTEXT.md`, "When You Come Back" |
+| A feature whose tickets are all done | `stages/retro/CONTEXT.md` |
 | Approved work to ship | `stages/06-release/CONTEXT.md` |
 | A typo, docs, or config fix | Make the change directly on `main` |
 
