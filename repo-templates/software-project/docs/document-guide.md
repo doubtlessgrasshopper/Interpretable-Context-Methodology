@@ -58,4 +58,4 @@ Layer 3 is the factory and Layer 4 is the product. If a file is a rule to follow
 
 ## Keeping It True
 
-Stage 05 corrects any reference doc a change made wrong, in the same commit as the change. Specs, tickets, and accepted ADRs are records of their time, so nobody updates them afterward.
+Stage 05 corrects any reference doc a change made wrong, in the same pull request as the change. Specs, tickets, and accepted ADRs are records of their time, so nobody updates them afterward.

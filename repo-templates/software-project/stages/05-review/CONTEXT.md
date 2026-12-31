@@ -10,7 +10,7 @@ Check a build against its ticket. Then accept it, send it back, or fix the ticke
 |--------|--------------|---------------|-----|
 | Stage 03 | `../../docs/tickets/NNN-[slug].md` | Full file | What was asked for |
 | Stage 04 | `../../docs/tickets/NNN-[slug].report.md` | Newest round | What the builder says happened |
-| Code | `git status` and `git diff` | All uncommitted changes, or the pushed branch | What really happened |
+| Code | `git diff origin/main...HEAD` | The whole diff, after step 1 | What really happened |
 | Reference | `references/review-checklist.md` | Full file | What to look for |
 | Reference | `../../docs/reference/conventions.md` | Full file | Rules the code must follow |
 | Reference | `../../docs/reference/architecture.md` | Full file | Boundaries to respect, and facts to correct |
@@ -21,21 +21,22 @@ Check a build against its ticket. Then accept it, send it back, or fix the ticke
 
 ## Process
 
-1. If the report says `blocked`, answer the question by editing the ticket, write a review round with the verdict `ticket updated`, and stop there.
-2. Compare the changed files with the ticket's scope.
-3. Run the test and lint commands yourself. The report's output does not count as proof.
-4. Check each acceptance criterion and note the evidence for it.
-5. Read the whole diff against the checklist.
-6. Write the review round, with one verdict.
-7. On `approved`, correct every reference doc this change made wrong.
-8. After the checkpoint, if the human decided differently, change the verdict to match and note why.
-9. Commit only on `approved`: the code, ticket files, and doc fixes together, with the ticket number first in the message. On any other verdict, leave the code uncommitted and send the ticket back to stage 04.
+1. On the ticket's branch, commit the build if it is not committed yet, then merge in the latest `main`. The review covers what would really be merged.
+2. If the report says `blocked`, answer the question by editing the ticket, write a review round with the verdict `ticket updated`, and go to step 9.
+3. Compare the changed files with the ticket's scope.
+4. Run the test and lint commands yourself. The report's output does not count as proof.
+5. Check each acceptance criterion and note the evidence for it.
+6. Read the whole diff against the checklist.
+7. Write the review round, with one verdict.
+8. On `approved`, correct every reference doc this change made wrong.
+9. Commit to the ticket's branch and push. On `approved`, open the pull request, or update the one already open. On any other verdict, send the ticket back to stage 04.
+10. If the human overrules the verdict, change it to match, note why, and redo step 9.
 
 ## Checkpoints
 
 | After Step | Agent Presents | Human Decides |
 |------------|---------------|---------------|
-| 7 | The verdict, the evidence, and any doc changes | Accept or overrule |
+| 9 | The verdict and evidence, with the pull request if approved | Merge it, or overrule the verdict |
 
 ## Audit
 
@@ -51,3 +52,4 @@ Check a build against its ticket. Then accept it, send it back, or fix the ticke
 |----------|----------|--------|
 | Review | `../../docs/tickets/NNN-[slug].review.md` | `TEMPLATE.review.md`, one new round per review |
 | Doc corrections, if any | `../../docs/reference/` | Edits in place |
+| Pull request, on `approved` | GitHub, from the ticket's branch into `main` | `../../.github/pull_request_template.md` |

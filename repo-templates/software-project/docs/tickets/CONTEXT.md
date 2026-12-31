@@ -1,6 +1,6 @@
 # Tickets
 
-How this folder works. Each ticket is up to three files that sort together. The files are the only record of a ticket's state.
+How this folder works. Each ticket is up to three files that sort together. Together with whether the branch is merged, they are the only record of a ticket's state.
 
 ## Files
 
@@ -10,6 +10,13 @@ How this folder works. Each ticket is up to three files that sort together. The 
 | `NNN-[slug].report.md` | Gemini | What was built, one round per build |
 | `NNN-[slug].review.md` | Claude | The verdict, one round per review |
 
+## Where to Look
+
+The ticket is on `main`. Its report and review stay on its branch, `NNN-[slug]`, until the pull request is merged. So for each ticket with no review on `main`:
+
+1. Run `git fetch`, then read the files on the branch, such as `git show origin/NNN-[slug]:docs/tickets/NNN-[slug].review.md`.
+2. If the branch is checked out in a folder listed by `git worktree list`, read them there instead. A new report is not committed until its review starts.
+
 ## State
 
 Compare the newest report round with the newest review round. If the report's number is higher, the report is newest. Otherwise the review is.
@@ -17,12 +24,13 @@ Compare the newest report round with the newest review round. If the report's nu
 | Newest is | It says | State | Next |
 |-----------|---------|-------|------|
 | Anything | The ticket has a `Dropped` line | Dropped | Nothing |
-| The ticket, with no report | A `Depends on` ticket is not done | Waiting | That ticket |
+| The ticket, with no report | A `Depends on` ticket is not merged | Waiting | That ticket |
 | The ticket, with no report | No open dependency | Ready | Stage 04 |
 | Report | `built` | Awaiting review | Stage 05 |
 | Report | `blocked` | Blocked | Stage 05 answers it |
 | Review | `changes requested` or `ticket updated` | Back to build | Stage 04 |
-| Review | `approved` | Done | Stage 06, or nothing |
+| Review, on the branch | `approved` | Approved | The human merges the pull request |
+| Review, on `main` | `approved` | Done | Stage 06, or nothing |
 
 ## Numbering
 

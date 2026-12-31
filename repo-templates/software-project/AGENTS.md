@@ -24,7 +24,13 @@ Work moves through numbered stages. Each stage has a contract that says what to 
 | Human | Decides at every checkpoint | All |
 
 - **Claude** writes specs, ADRs, tickets, and reviews. It writes feature code or tests only when the human asks. Tiny changes, prototypes, and docs are fine.
-- **Gemini** builds one ticket at a time, changes only the files in its scope, leaves the work uncommitted, and writes the report beside the ticket.
+- **Gemini** builds one ticket at a time, changes only the files in its scope, leaves the work uncommitted on the ticket's branch, and writes the report beside the ticket.
+
+## Branches
+
+- Briefs, designs, ADRs, tickets, and direct fixes are committed to `main`.
+- Each ticket is built and reviewed on its own branch, `NNN-[slug]`, made from the latest `main`.
+- Each ticket gets one pull request, titled `NNN: [goal]`. Claude opens it when the review says `approved`. The human squash-merges it, so `main` gains one commit per ticket.
 
 ## Commands
 
@@ -51,4 +57,4 @@ Work moves through numbered stages. Each stage has a contract that says what to 
 
 ## Definition of Done
 
-A ticket is done when every acceptance criterion is met, Claude has rerun the tests and lint and they pass, the newest review says `approved`, and any reference doc the change made wrong is corrected.
+A ticket is done when every acceptance criterion is met, Claude has rerun the tests and lint and they pass, the newest review says `approved`, any reference doc the change made wrong is corrected, and the pull request is merged.

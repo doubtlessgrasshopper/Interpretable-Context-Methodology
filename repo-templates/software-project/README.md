@@ -19,7 +19,7 @@ Each piece of work goes through the folders in [stages/](stages/), in number ord
 | What the product is and is not | [docs/reference/product.md](docs/reference/product.md) |
 | How it is built | [docs/reference/architecture.md](docs/reference/architecture.md) |
 | Why it is built that way | [docs/adr/](docs/adr/) |
-| What is being worked on | [docs/tickets/](docs/tickets/), or type `status` in Claude Code |
+| What is being worked on | Type `status` in Claude Code. Approved work waits as an open pull request. |
 | Where a new document should go | [docs/document-guide.md](docs/document-guide.md) |
 
 The structure follows the [Interpretable Context Methodology](https://github.com/RinDig/Interpretable-Context-Methodology) by Jake Van Clief.

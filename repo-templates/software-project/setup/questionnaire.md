@@ -58,5 +58,6 @@ These questions set up the project. They are not about its first feature, which 
 
 3. Show the human `AGENTS.md` and `docs/reference/product.md`, and make their corrections.
 4. Delete the "Set Up This Repo" section from `README.md`, the `setup` row from the Triggers table in `AGENTS.md`, and the `setup/` folder.
-5. Commit.
-6. List anything still marked `undecided`, and offer to start stage 01 with the first feature.
+5. Commit to `main` and push.
+6. Offer to change two GitHub settings that a template cannot carry over: allow only squash merging, with the pull request title as the commit message, and delete branches automatically after merging.
+7. List anything still marked `undecided`, and offer to start stage 01 with the first feature.

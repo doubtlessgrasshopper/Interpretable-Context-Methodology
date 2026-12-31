@@ -12,7 +12,7 @@ Find the row that matches what you have. Open that contract and nothing else yet
 | A ticket to build, or a review sending one back | `stages/04-build/CONTEXT.md` |
 | A build report with no review of that round | `stages/05-review/CONTEXT.md` |
 | Approved work to ship | `stages/06-release/CONTEXT.md` |
-| A typo, docs, or config fix | Make the change directly |
+| A typo, docs, or config fix | Make the change directly on `main` |
 
 ## Shared Resources
 

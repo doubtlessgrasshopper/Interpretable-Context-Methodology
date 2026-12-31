@@ -35,6 +35,7 @@ The template follows [`_core/CONVENTIONS.md`](../_core/CONVENTIONS.md), with the
 | Outputs are not committed | Everything is committed | In software, the record of why is worth keeping |
 | `status` checks for files in `output/` | `status` reads each ticket's newest round | Many tickets are open at once, at different stages |
 | `CLAUDE.md` holds Layer 0 | `AGENTS.md` holds it and `CLAUDE.md` imports it | Agents from two companies read the same rules |
+| No branching rules | One branch and one pull request per ticket | Tickets can be built at the same time, and a build can be reviewed from any machine |
 | `setup/` stays in the workspace | `setup` deletes itself at the end | A project is set up once |
 
 Contracts, checkpoints, audits, layers, one home per fact, and line limits are unchanged.

@@ -15,10 +15,10 @@ Ship approved work to the place named in `references/runbook.md`.
 
 ## Process
 
-1. Confirm that every ticket in the log is done and that nothing is uncommitted. If the runbook still says `undecided`, write its steps with the human first.
+1. On the latest `main`, confirm that nothing is uncommitted and that no approved pull request meant for this release is still open. If the runbook still says `undecided`, write its steps with the human first.
 2. Run the test and lint commands on the commit to be released.
 3. Write the `CHANGELOG.md` entry in words a user would understand.
-4. After the checkpoint, follow the runbook. The human runs any step that publishes, spends money, or needs a login.
+4. After the checkpoint, commit the entry to `main` and follow the runbook. The human runs any step that publishes, spends money, or needs a login.
 5. Do the runbook's checks on the live release, then tag the commit.
 6. Fix any runbook step that turned out to be wrong or missing.
 

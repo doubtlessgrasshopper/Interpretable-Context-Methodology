@@ -1,10 +1,10 @@
-## Tickets
+## Ticket
 
-<!-- Link each ticket file, or say "none" for a typo, docs, or config fix. -->
+<!-- Title this pull request "NNN: [goal]". Link the ticket and its review here. -->
 
 ## What Changed
 
-<!-- For someone who has not read the tickets. -->
+<!-- For someone who has not read the ticket. -->
 
 ## How It Was Checked
 
