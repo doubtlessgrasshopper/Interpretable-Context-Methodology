@@ -46,5 +46,5 @@ These answers only decide which files the project keeps, who builds, and its lic
 4. Show the human `AGENTS.md`, and make their corrections.
 5. Delete the `setup` row from the Triggers table in `AGENTS.md`, and the `setup/` folder.
 6. Commit to `main` and push.
-7. Offer to change two GitHub settings that a template cannot carry over: allow only squash merging, with the pull request title as the commit message, and delete branches automatically after merging.
+7. Offer to change two GitHub settings that a template cannot carry over: allow only squash merging, with the pull request title as the commit message, and delete branches automatically after merging. If GitHub refuses, as it does in cloud sessions, tell the human to set both in the repo's Settings, under General.
 8. Tell the human the next step: type `/mattpocock-skills:grill-with-docs` and their first idea. If the whole project is too big to talk through in one session, `/mattpocock-skills:wayfinder` comes first.
