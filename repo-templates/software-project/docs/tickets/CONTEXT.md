@@ -36,4 +36,4 @@ Compare the newest report round with the newest review round. If the report's nu
 
 ## Numbering
 
-Three digits, one higher than the last, never reused. To drop a ticket, keep the file and add a `**Dropped:** [reason]` line under its title.
+Three digits, one higher than the last, never reused. To drop a ticket, keep the file and add a `**Dropped:** [reason]` line under its title. If it has a branch, copy its report and review from there to `main` in the same commit, because the branch never merges and the retro needs them.

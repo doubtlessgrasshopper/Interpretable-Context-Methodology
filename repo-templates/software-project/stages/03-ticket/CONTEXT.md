@@ -34,7 +34,7 @@ After a live spec changes, compare every one of its tickets with the changed sto
 |---------------|---------|
 | Not affected | Leave it |
 | Affected, with no branch yet | Edit it, then do step 4 for it |
-| Affected, with a branch | Drop it, close its pull request, and write a new ticket that says what to reuse from the old branch |
+| Affected, with a branch | Drop it as `../../docs/tickets/CONTEXT.md` says, close its pull request, and write a new ticket that says what to reuse from the old branch |
 | Affected, and merged | Write a new ticket that changes the result |
 | No longer needed | Drop it |
 | Missing, for a new story | Write one |
@@ -51,7 +51,7 @@ Point any `Blocked by` that names a dropped ticket at its replacement, or remove
 
 | Check | Pass Condition |
 |-------|---------------|
-| Spec is covered | Every story in the spec is named by at least one ticket |
+| Spec is covered | Every story in the spec is named by at least one ticket that is not dropped |
 | Stands alone | In a `checked` ticket, every type, path, and value the builder needs is in it or in a file it lists |
 | Paths are real | Each file in scope exists today or is marked `new` |
 | No collisions | No two tickets that can run at the same time share a file |
